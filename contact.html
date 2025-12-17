@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+<header>
+<nav aria-label="Primary navigation" class="nav">
+<a href="index.html" class="logo-link">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 100 100">
+        <defs>
+            <linearGradient id="gradJK" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0b3d91"/>
+                <stop offset="100%" stop-color="#f7a600"/>
+            </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="45" fill="url(#gradJK)"/>
+        <text x="50" y="58" text-anchor="middle" font-size="40" fill="white" font-family="Arial" font-weight="700">
+            JK
+        </text>
+    </svg>
+</a>
+
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+    <h1>Contact Us</h1>
+    <form action="#" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="reason">Reason for Contact:</label>
+        <select id="reason" name="reason" required>
+            <option value="">Select a reason</option>
+            <option value="inquiry">Inquiry</option>
+            <option value="feedback">Feedback</option>
+            <option value="support">Support</option>
+        </select>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <label>
+            <input type="checkbox" name="consent" required>
+            I consent to having this website store my submitted information.
+        </label>
+
+        <button type="submit">Submit</button>
+    </form>
+    <footer style="background:#f4f7ff; padding:30px 20px; text-align:center; color:var(--muted);">
+    <p>&copy; 2025 Keth Yuot | My Website | Built with ❤️ using HTML & CSS</p>
+  </footer>
+</body>
+</html>

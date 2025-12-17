@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio & Learning Log</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+<header>
+<nav aria-label="Primary navigation" class="nav">
+<a href="index.html" class="logo-link">
+    <svg class="logo" xmlns="http://www.w3.org/2000/svg" width="65" height="65" viewBox="0 0 100 100">
+        <defs>
+            <linearGradient id="gradJK" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0b3d91"/>
+                <stop offset="100%" stop-color="#f7a600"/>
+            </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="45" fill="url(#gradJK)"/>
+        <text x="50" y="58" text-anchor="middle" font-size="40" fill="white" font-family="Arial" font-weight="700">
+            JK
+        </text>
+    </svg>
+</a>
+
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+    <div class="container">
+        <h1>My Portfolio & Learning Log</h1>
+        
+        <!-- Projects Section -->
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="card">
+                <h3>Community Health Tracker</h3>
+                <p>A mobile-friendly web app for tracking local health metrics and clinic locations. Built with HTML, CSS, and JavaScript to work on low-bandwidth networks.</p>
+                <div class="role">Role: Full-stack Developer</div>
+                <div class="constraint">
+                    <strong>Challenge:</strong> Intermittent internet connectivity. <strong>Adaptation:</strong> Implemented offline-first design using local storage for data caching.
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>Agricultural Price Dashboard</h3>
+                <p>Interactive dashboard displaying real-time crop prices for farmers in rural Kenya. Designed for accessibility on older Android devices.</p>
+                <div class="role">Role: Frontend Developer</div>
+                <div class="constraint">
+                    <strong>Challenge:</strong> Limited device RAM and processing power. <strong>Adaptation:</strong> Optimized images and reduced JavaScript; used CSS Grid for responsive design.
+                </div>
+            </div>
+            
+            <div class="card">
+                <h3>School Digital Library Portal</h3>
+                <p>Lightweight platform for sharing educational resources among students using QR codes and minimal data usage. Tested in low-connectivity environments.</p>
+                <div class="role">Role: UX/UI & Developer</div>
+                <div class="constraint">
+                    <strong>Challenge:</strong> Unreliable power supply. <strong>Adaptation:</strong> Created progressive web app (PWA) with service workers for offline access.
+                </div>
+            </div>
+        </div>
+        
+        <!-- Skills Matrix -->
+        <h2>Skills Matrix</h2>
+        <table class="skills-table">
+            <thead>
+                <tr>
+                    <th>Skill</th>
+                    <th class="beginner">Beginner</th>
+                    <th class="intermediate">Intermediate</th>
+                    <th class="advanced">Advanced</th>
+                    <th class="target">Target (This Term)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>HTML</strong></td>
+                    <td></td>
+                    <td></td>
+                    <td class="advanced">✓</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><strong>CSS & Responsive Design</strong></td>
+                    <td></td>
+                    <td></td>
+                    <td class="advanced">✓</td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <td><strong>JavaScript</strong></td>
+                    <td></td>
+                    <td class="intermediate">✓</td>
+                    <td></td>
+                    <td class="target">Advanced</td>
+                </tr>
+                <tr>
+                    <td><strong>React / Frameworks</strong></td>
+                    <td class="beginner">✓</td>
+                    <td></td>
+                    <td></td>
+                    <td class="target">Intermediate</td>
+                </tr>
+                <tr>
+                    <td><strong>Backend (Node.js)</strong></td>
+                    <td class="beginner">✓</td>
+                    <td></td>
+                    <td></td>
+                    <td class="target">Intermediate</td>
+                </tr>
+                <tr>
+                    <td><strong>Database Design</strong></td>
+                    <td></td>
+                    <td class="intermediate">✓</td>
+                    <td></td>
+                    <td class="target">Advanced</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <!-- Roadmap -->
+        <h2>What's Next? 📍 Roadmap</h2>
+        <div class="roadmap">
+            <ul>
+                <li><span class="timebound">By Week 3:</span> Complete 2 advanced JavaScript projects (DOM manipulation & API integration)</li>
+                <li><span class="timebound">By Week 5:</span> Build a React mini-app with state management (Todo or Weather app)</li>
+                <li><span class="timebound">By Week 7:</span> Deploy first full-stack project with backend API and database</li>
+                <li><span class="timebound">By Week 9:</span> Implement authentication and learn security best practices</li>
+                <li><span class="timebound">By End of Term:</span> Contribute to an open-source project or build a portfolio piece solving a local problem</li>
+            </ul>
+        </div>
+    </div>
+    <footer style="background:#f4f7ff; padding:30px 20px; text-align:center; color:var(--muted);">
+    <p>&copy; 2025 Keth Yuot | My Website | Built with ❤️ using HTML & CSS</p>
+  </footer>
+</body>
+</html>
